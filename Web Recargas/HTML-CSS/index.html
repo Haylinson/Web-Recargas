@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BilleteraRD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <!--Contenedor global del header-->
+        <div class="container1">
+            <!--Contenedor del logo-->
+            <div class="logo">
+                <img src="/Web Recargas/image/image-logo.jpg" alt="Icono del logo" class="logo-icon">
+                <span class="logo-text"><strong>BilleteraRD</strong></span>
+            </div>
+            <!--Contenedor del menú de navegación-->
+            <div class="container2">
+                <nav class="nav-menu">
+                    <ul>
+                        <li class="list-item"><a href="#recargas" class="link-item">Recargas</a></li>
+                        <li class="list-item"><a href="#pagos" class="link-item">Pagos</a></li>
+                        <li class="list-item"><a href="#enviar" class="link-item">Enviar</a></li>
+                    </ul>
+                    <!--Botones del nav-->
+                    <div class="nav-buttons">
+                        <button class="btn-login">Iniciar Sesión</button>
+                        <button class="btn-signup">Regístrate</button>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!--Cierre del HEADER-->
+    <main class="contenido-principal">
+        <!--Contenedor del titulo y eslogan de la pagina-->
+        <div class="side-left">
+            <h1>Tu dinero y tus recargas en un solo lugar</h1>
+            <p>Recarga tu celular, paga tus servicos, envia dinero y más</p>
+            <button class="btn-get-started">Comenzar</button>
+        </div>
+        <!--Contenedor del icono de la parte derecha del main principal-->
+        <div class="side-right">
+            <img src="/Web Recargas/icons/02_recargas_phone.svg" alt="Imagen de un teléfono móvil mostrando la aplicación BilleteraRD" class="main-image">
+        </div>
+    </main>
+    <hr>
+    <br> <br> <br>
+    <!--Contenedor (botones) seccion principal-->
+    <section class="service">
+        <!--Boton para sesion de recargas-->
+        <button id="recargas" class="btn-recargas scroll-offset">
+            <a href="#link-recargas">
+                <img src="/Web Recargas/icons/13_qr_code.svg" alt="Icono de recargas" class="service-icon-recargas">
+                <h2>Recargas</h2>
+                <p>Recarga tu movil aqui</p>
+            </a>
+        </button>
+        <!--Boton para sesion de pagos-->
+        <button id="pagos" class="btn-pagos scroll-offset">
+            <a href="#link-pagos">
+                <img src="/Web Recargas/icons/03_pagos_card.svg" alt="Icono de pagos" class="service-icon-pagos">
+                <h2>Pagos</h2>
+                <p>Paga tus servicios facil y rapido</p>
+            </a>
+        </button>
+        <!--Boton para sesion de enviar dinero-->
+        <button id="enviar" class="btn-enviar scroll-offset">
+            <a href="#link-enviar">
+                <img src="/Web Recargas/icons/04_enviar_dinero_transfer.svg" alt="Icono de enviar dinero" class="service-icon-enviar">
+                <h2>Enviar</h2>
+                <p>Envía dinero a tus amigos y familiares</p>
+            </a>
+        </button>
+        <!--Boton para sesion de historial-->
+        <button class="btn-historial">
+            <a href="#link-historial">
+                <img src="/Web Recargas/icons/05_historial_clock.svg" alt="Icono de historial" class="service-icon-historial">
+                <h2>Historial</h2>
+                <p>Revisa tus transacciones pasadas</p>
+            </a>
+        </button>
+        <!--Boton para sesion de swguridad-->
+        <button class="btn-security">
+            <a href="#link-seguridad">
+                <img src="/Web Recargas/icons/14_seguridad_lock.svg" alt="Icono de seguridad" class="service-icon-security">
+                <h2>Seguridad</h2>
+                <p>Tu seguridad es nuestra prioridad</p>
+            </a>
+        </button>
+        <!--Boton de sesion Soporte-->
+        <button class="btn-soporte">
+            <a href="#link-soporte">
+                <img src="/Web Recargas/icons/10_ayuda_support.svg" alt="Icono de soporte" class="service-icon-soporte">
+                <h2>Soporte</h2>
+                <p>Estamos aquí para ayudarte 24/7</p>
+            </a>
+        </button>
+    </section>
+    <!--Cierre del main-->
+    <!--Seccion de contacto e informacion-->
+    <section class="seccion-info">
+        <div class="icon-iconss">
+            <img src="/Web Recargas/icons/15_notificacion_bell.svg" alt="Icono de contacto" class="info-icon">
+        </div>
+        <div class="container-form">
+            <h1>¿Tienes preguntas?</h1>
+            <form action="" method="post">
+                <h2>Contáctanos</h2>
+                <!--Input de texto (nombre)!-->
+                <input type="text" id="nombre" name="nombre" placeholder="Nombre:" required> <br> <br>
+                <!--Input de correo electronico!-->
+                <input type="email" id="email" name="email" placeholder="Correo Electronico:" required> <br> <br>
+                <!--Textarea para el mensaje!-->
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escriba su mensaje aqui:" required></textarea> <br> <br>
+                <button type="submit" class="btn-enviar-mensaje">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+    <br> <br> <br>
+    <!--SECCION FOOTER-->
+    <footer class="footer-fotter">
+        <p class="p-footer">&copy; 2025 BilleteraRD. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
